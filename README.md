@@ -1,4 +1,4 @@
-# SmartHire AI
+# ResumeScreeningAI
 
 SmartHire AI analyzes PDF resumes, extracts candidate details, and scores job-fit using AI.
 
