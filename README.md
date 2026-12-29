@@ -1,10 +1,10 @@
-# SmartHire AI
+# ResumeScreening AI
 
-SmartHire AI analyzes PDF resumes, extracts candidate details, and scores job-fit using AI.
+ResumeScreening AI analyzes PDF resumes, extracts candidate details, and scores job-fit using AI.
 
 ## Live Demo
 
-https://smarthire-ai-1qr9.onrender.com
+https://ResumeScreening-ai-1qr9.onrender.com
 
 ## Features
 
@@ -55,7 +55,7 @@ streamlit run app.py
 
 - Build command: `pip install -r requirements.txt`
 - Start command: `streamlit run app.py --server.address 0.0.0.0 --server.port $PORT --server.headless true`
-- Set env vars: `OPENAI_API_KEY`, `GEMINI_API_KEY`, `SMARTHIRE_USE_AI_QUESTIONS`
+- Set env vars: `OPENAI_API_KEY`, `GEMINI_API_KEY`, `ResumeScreening_USE_AI_QUESTIONS`
 
 ## Main Files
 

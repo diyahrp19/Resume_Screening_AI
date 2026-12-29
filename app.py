@@ -121,7 +121,7 @@ def analyze_candidate(job_desc: str, structured: Dict[str, Any]) -> Dict[str, An
 
 
 st.set_page_config(
-    page_title="SmartHireAI",
+    page_title="ResumeScreeningAI",
     page_icon="🚀",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -1032,7 +1032,7 @@ def main():
     <div class="hero-shell">
         <div class="hero-overlay"></div>
         <div class="hero-content">
-            <h1 class="hero-title">SmartHire AI</h1>
+            <h1 class="hero-title">ResumeScreening AI</h1>
             <p class="hero-subtitle">
                 Screen resumes with confidence, rank candidates intelligently, and uncover skill-fit insights in a polished AI recruitment dashboard.
             </p>

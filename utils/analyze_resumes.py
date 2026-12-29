@@ -235,7 +235,7 @@ class ResumeAnalyzer:
 
 
 def main():
-    print("SmartHire AI - Resume Analysis System")
+    print("ResumeScreening AI - Resume Analysis System")
     print("=" * 50)
     
     sample_job_description = """

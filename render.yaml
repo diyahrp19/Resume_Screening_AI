@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: smarthire-ai
+    name: ResumeScreening-ai
     env: python
     plan: free
     buildCommand: pip install -r requirements.txt
@@ -13,5 +13,5 @@ services:
         sync: false
       - key: GEMINI_API_KEY
         sync: false
-      - key: SMARTHIRE_USE_AI_QUESTIONS
+      - key: ResumeScreening_USE_AI_QUESTIONS
         value: "false"

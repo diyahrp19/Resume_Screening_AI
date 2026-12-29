@@ -19,7 +19,7 @@ class InterviewQuestionGenerator:
         self.model = model
         self.api_key = api_key or os.getenv("GEMINI_API_KEY")
         self.max_questions = 3
-        self.use_ai = str(os.getenv("SMARTHIRE_USE_AI_QUESTIONS", "false")).lower() == "true"
+        self.use_ai = str(os.getenv("ResumeScreening_USE_AI_QUESTIONS", "false")).lower() == "true"
         self._model_fallbacks = [
             self.model,
             "gemini-2.0-flash",

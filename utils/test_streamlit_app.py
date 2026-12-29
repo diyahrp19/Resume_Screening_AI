@@ -131,7 +131,7 @@ def test_app_imports():
 
 def main():
     """Run all tests."""
-    print("SmartHire AI - Streamlit App Test Suite")
+    print("ResumeScreening AI - Streamlit App Test Suite")
     print("=" * 50)
     
     try:

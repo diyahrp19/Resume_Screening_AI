@@ -1,4 +1,4 @@
-# SmartHire AI - Interview Questions UI Enhancement ✅ COMPLETE
+# ResumeScreening AI - Interview Questions UI Enhancement ✅ COMPLETE
 
 ## All Steps Completed ✅ (5/5)
 

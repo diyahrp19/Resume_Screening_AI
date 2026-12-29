@@ -80,7 +80,7 @@ def demonstrate_expected_output():
     print("When you run the script with actual PDF files, you'll see output like this:")
     print()
     
-    print("SmartHire AI - Resume Analysis System")
+    print("ResumeScreening AI - Resume Analysis System")
     print("==================================================")
     print()
     print("Job Description:")
