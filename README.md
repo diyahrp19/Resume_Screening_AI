@@ -2,10 +2,6 @@
 
 ResumeScreening AI analyzes PDF resumes, extracts candidate details, and scores job-fit using AI.
 
-## Live Demo
-
-https://smarthire-ai-1qr9.onrender.com
-
 ## Features
 
 - Parse PDF resumes into structured candidate data
